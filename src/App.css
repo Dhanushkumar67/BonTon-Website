@@ -1,0 +1,33 @@
+.stack-container {
+  width: 100%;
+  min-height: 850px; /* default height */
+  position: relative;
+}
+
+/* Tablet portrait */
+@media (min-width: 768px) and (max-width: 1024px) and (orientation: portrait) {
+  .stack-container {
+    min-height: 600px;
+  }
+}
+
+/* Tablet landscape */
+@media (min-width: 768px) and (max-width: 1024px) and (orientation: landscape) {
+  .stack-container {
+    min-height: 500px;
+  }
+}
+
+/* Mobile landscape */
+@media (max-width: 767px) and (orientation: landscape) {
+  .stack-container {
+    min-height: 550px;
+  }
+}
+
+/* Mobile portrait */
+@media (max-width: 767px) and (orientation: portrait) {
+  .stack-container {
+    min-height: 850px;
+  }
+}
